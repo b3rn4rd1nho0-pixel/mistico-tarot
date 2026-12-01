@@ -3,87 +3,109 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tiragens da Star - Tarô e Baralho Cigano</title>
+  <title>Star Caminhos | Tarô & Baralho Cigano</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Fumacinha e Estrelas de fundo -->
-  <div class="mist"></div>
-  <div class="stars" id="stars"></div>
-  
-  <!-- Container das cartas voando -->
-  <div id="flying-cards-container"></div>
+  <!-- Fundo animado com cartas voando -->
+  <div class="flying-cards" id="flying-cards"></div>
 
-  <!-- Header -->
+  <!-- Cabeçalho -->
   <header class="hero">
-    <h1 class="title">Tiragens da Star</h1>
-    <p class="subtitle">Tarô, Baralho Cigano e orientação para o seu caminho</p>
-    <a href="https://wa.me/5544999275642" target="_blank" class="btn-primary">Agendar pelo WhatsApp ✦</a>
+    <div class="hero-content">
+      <p class="pre-title">Orientação e Autoconhecimento</p>
+      <h1 class="main-title">Star Caminhos</h1>
+      <div class="divider"></div>
+      <p class="description">Tarô, Baralho Cigano e conselhos personalizados<br>para iluminar o seu caminho.</p>
+      <a href="https://wa.me/5544999275642" target="_blank" class="btn-elegant">Agendar Consulta</a>
+    </div>
   </header>
 
-  <!-- Seção: Sobre -->
-  <section class="about glass-panel">
-    <h2>Muito mais que uma tiragem</h2>
-    <p>
-      A Star é cartomante e utiliza as cartas do Tarô e do Baralho Cigano para trazer clareza sobre a sua vida. 
-      <strong>Além de tirar as cartas, a Star vai te dar conselhos sobre o que fazer</strong>, como agir e quais caminhos seguir, te guiando de forma personalizada e acolhedora.
-    </p>
-  </section>
-
-  <!-- Serviços -->
-  <section class="services">
-    <h2>Serviços e Valores</h2>
-    <div class="services-grid">
-      
-      <div class="service glass-panel">
-        <h3>🔮 TARÔ</h3>
-        <p><strong>Complexa:</strong> R$ 7,00</p>
-        <p><strong>Combo 5 Tiragens:</strong> R$ 30,00</p>
-      </div>
-
-      <div class="service glass-panel">
-        <h3>🌙 BARALHO CIGANO</h3>
-        <p><strong>Complexa:</strong> R$ 5,50</p>
-        <p><strong>Combo 5 Tiragens:</strong> R$ 25,00</p>
-      </div>
-
-      <div class="service glass-panel">
-        <h3>✨ OBJETIVA</h3>
-        <p><strong>Tiragem:</strong> R$ 4,50</p>
-        <p><strong>Combo 5 Tiragens:</strong> R$ 20,00</p>
-      </div>
-
-    </div>
-
-    <div class="payment-info glass-panel">
-      <p>💳 <strong>PAGAMENTO VIA PIX</strong> - Já paga e já garante!</p>
-      <p>⏰ <strong>Horário de Atendimento:</strong><br>
-      Segunda a Sexta: 10h às 17h<br>
-      Sábado e Domingo: 15h às 22h</p>
+  <!-- Seção: A Experiência -->
+  <section class="experience">
+    <div class="text-block">
+      <h2>A Experiência</h2>
+      <p>A Star não apenas lê as cartas. Ela utiliza os arquétipos do Tarô e do Baralho Cigano para trazer clareza absoluta sobre a sua situação.</p>
+      <p><em>"Além de revelar o que está oculto, a Star te guia com conselhos práticos sobre como agir e quais caminhos seguir."</em></p>
     </div>
   </section>
 
-  <!-- Contato -->
-  <section class="contact glass-panel">
-    <h2>Agende sua tiragem</h2>
-    <p class="hint">Manda mensagem no PV pra agendar!</p>
+  <!-- Seção: Menu de Serviços -->
+  <section class="services-section">
+    <h2 class="section-title">Serviços & Valores</h2>
     
-    <div class="contact-buttons">
-      <a href="https://wa.me/5544999275642" target="_blank" class="btn-contact btn-whatsapp">
-        WhatsApp: (44) 99927-5642
-      </a>
-      <a href="https://www.tiktok.com/@star.caminhos" target="_blank" class="btn-contact btn-tiktok">
-        TikTok: @star.caminhos
-      </a>
+    <div class="menu-grid">
+      <!-- Tarô -->
+      <div class="menu-card">
+        <div class="menu-header">
+          <h3>Tarô</h3>
+          <span class="icon">✦</span>
+        </div>
+        <ul class="menu-list">
+          <li><span>Tiragem Complexa</span> <span class="price">R$ 7,00</span></li>
+          <li><span>Combo (5 Tiragens)</span> <span class="price">R$ 30,00</span></li>
+        </ul>
+      </div>
+
+      <!-- Baralho Cigano -->
+      <div class="menu-card">
+        <div class="menu-header">
+          <h3>Baralho Cigano</h3>
+          <span class="icon">☾</span>
+        </div>
+        <ul class="menu-list">
+          <li><span>Tiragem Complexa</span> <span class="price">R$ 5,50</span></li>
+          <li><span>Combo (5 Tiragens)</span> <span class="price">R$ 25,00</span></li>
+        </ul>
+      </div>
+
+      <!-- Objetiva -->
+      <div class="menu-card">
+        <div class="menu-header">
+          <h3>Tiragem Objetiva</h3>
+          <span class="icon">✧</span>
+        </div>
+        <ul class="menu-list">
+          <li><span>Pergunta Única</span> <span class="price">R$ 4,50</span></li>
+          <li><span>Combo (5 Tiragens)</span> <span class="price">R$ 20,00</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <footer>
-    <p>✦ Tiragens da Star ✦</p>
-    <p class="small">Feito com intuição, mistério e estrelas</p>
+  <!-- Seção: Informações Práticas -->
+  <section class="info-section">
+    <div class="info-box">
+      <h3>Horários de Atendimento</h3>
+      <p>Segunda a Sexta<br><strong>10h às 17h</strong></p>
+      <p>Sábado e Domingo<br><strong>15h às 22h</strong></p>
+    </div>
+    <div class="info-box">
+      <h3>Pagamento</h3>
+      <p>Via PIX</p>
+      <p class="highlight-text">Já paga, já garante!</p>
+      <p class="small-text">Agendamento exclusivo pelo WhatsApp.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé / Contato -->
+  <footer class="contact-footer">
+    <h2>Vamos conversar?</h2>
+    <p>Manda uma mensagem no PV para agendar a sua tiragem.</p>
+    
+    <div class="contact-links">
+      <a href="https://wa.me/5544999275642" target="_blank" class="link-btn">
+        WhatsApp <span>(44) 99927-5642</span>
+      </a>
+      <a href="https://www.tiktok.com/@star.caminhos" target="_blank" class="link-btn">
+        TikTok <span>@star.caminhos</span>
+      </a>
+    </div>
+    
+    <p class="copyright">© 2024 Star Caminhos. Todos os direitos reservados.</p>
   </footer>
 
   <script src="script.js"></script>
