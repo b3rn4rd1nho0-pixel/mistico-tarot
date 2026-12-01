@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mística Tarot — Leitura Colorida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Blobs coloridos de fundo -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="blob blob-4"></div>
+
+  <!-- Header -->
+  <header class="hero">
+    <h1 class="title">Mística Tarot</h1>
+    <p class="subtitle">Desvende os mistérios do seu destino</p>
+    <a href="#cartas" class="btn-primary">Tirar uma carta ✦</a>
+  </header>
+
+  <!-- Seção: Sobre -->
+  <section class="about">
+    <h2>Sobre</h2>
+    <p>
+      A leitura de tarot é uma prática milenar de autoconhecimento. Cada carta
+      traz símbolos e arquétipos que ajudam a refletir sobre o presente,
+      compreender o passado e enxergar possibilidades do futuro.
+    </p>
+  </section>
+
+  <!-- Seção: Cartas -->
+  <section class="cards-section" id="cartas">
+    <h2>Escolha uma carta</h2>
+    <p class="hint">Clique ou arraste para revelar</p>
+
+    <div class="cards-grid">
+      <div class="card" data-name="O Louco" data-meaning="Novos começos, liberdade e aventura. Confie no desconhecido.">
+        <div class="card-inner">
+          <div class="card-face card-back">✦</div>
+          <div class="card-face card-front card-c1">
+            <span class="card-num">0</span>
+            <span class="card-emoji">🃏</span>
+            <span class="card-title">O Louco</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="A Estrela" data-meaning="Esperança, inspiração e cura. O universo está a seu favor.">
+        <div class="card-inner">
+          <div class="card-face card-back">✦</div>
+          <div class="card-face card-front card-c2">
+            <span class="card-num">XVII</span>
+            <span class="card-emoji">⭐</span>
+            <span class="card-title">A Estrela</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="A Lua" data-meaning="Intuição, ilusão e mistério. Confie nos seus sonhos.">
+        <div class="card-inner">
+          <div class="card-face card-back">✦</div>
+          <div class="card-face card-front card-c3">
+            <span class="card-num">XVIII</span>
+            <span class="card-emoji">🌙</span>
+            <span class="card-title">A Lua</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" data-name="O Sol" data-meaning="Sucesso, alegria e vitalidade. Brilhe sem medo.">
+        <div class="card-inner">
+          <div class="card-face card-back">✦</div>
+          <div class="card-face card-front card-c4">
+            <span class="card-num">XIX</span>
+            <span class="card-emoji">☀️</span>
+            <span class="card-title">O Sol</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="result" id="result"></div>
+  </section>
+
+  <!-- Serviços -->
+  <section class="services">
+    <h2>Serviços</h2>
+    <div class="services-grid">
+      <div class="service s1">
+        <h3>🔮 Leitura Simples</h3>
+        <p>Uma pergunta, uma carta. Ideal para o dia a dia.</p>
+      </div>
+      <div class="service s2">
+        <h3>🌙 Leitura Profunda</h3>
+        <p>Três cartas: passado, presente e futuro.</p>
+      </div>
+      <div class="service s3">
+        <h3>✨ Leitura Completa</h3>
+        <p>Tiragem completa com análise detalhada.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>✦ Mística Tarot ✦</p>
+    <p class="small">Feito com intuição e muitas cores</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+          </html>
